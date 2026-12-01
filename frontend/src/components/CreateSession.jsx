@@ -11,8 +11,8 @@ export default function CreateSession() {
     try {
       const backendHost =
         window.location.hostname === "localhost"
-          ? "localhost:8000"
-          : `${window.location.hostname}:8000`;
+          ? "localhost:9000"
+          : `${window.location.hostname}:9000`;
 
       const response = await axios.post(`http://${backendHost}/api/v1/rooms`);
       const { room_id } = response.data;

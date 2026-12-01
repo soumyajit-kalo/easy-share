@@ -32,12 +32,12 @@ _For installation and environment configuration instructions, see the **[README.
 
 ### Base Network Interfaces
 
-The server binds to address `0.0.0.0` on port `8000`. This configuration exposes the API over your local network interface so other devices can access it.
+The server binds to address `0.0.0.0` on port `9000`. This configuration exposes the API over your local network interface so other devices can access it.
 
 | Protocol      | Path Context      | Local Development Endpoint     | Local Network Endpoint              |
 | :------------ | :---------------- | :----------------------------- | :---------------------------------- |
-| **HTTP**      | API Endpoint      | `http://localhost:8000/api/v1` | `http://<your-host-ip>:8000/api/v1` |
-| **WebSocket** | Real-time Channel | `ws://localhost:8000/ws`       | `ws://<your-host-ip>:8000/ws`       |
+| **HTTP**      | API Endpoint      | `http://localhost:9000/api/v1` | `http://<your-host-ip>:9000/api/v1` |
+| **WebSocket** | Real-time Channel | `ws://localhost:9000/ws`       | `ws://<your-host-ip>:9000/ws`       |
 
 ---
 
@@ -169,7 +169,7 @@ Retrieves a file from temporary storage and streams it to the receiving client i
 A client establishes a bidirectional real-time connection using the following WebSocket URL structure:
 
 ```text
-ws://<host-ip>:8000/ws/{room_id}/{device_id}
+ws://<host-ip>:9000/ws/{room_id}/{device_id}
 ```
 
 - **`room_id`**: The target 7-digit PIN room.

@@ -74,8 +74,8 @@ export const useAppStore = create((set, get) => ({
 
     const backendHost =
       window.location.hostname === "localhost"
-        ? "localhost:8000"
-        : `${window.location.hostname}:8000`;
+        ? "localhost:9000"
+        : `${window.location.hostname}:9000`;
 
     const wsProtocol = window.location.protocol === "https:" ? "wss" : "ws";
     const wsUrl = `${wsProtocol}://${backendHost}/ws/${roomId}/${deviceId}`;

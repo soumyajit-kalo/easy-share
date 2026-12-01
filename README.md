@@ -132,7 +132,7 @@ pip install -r requirements.txt
 python app\main.py
 ```
 
-_The backend server should now be running. You can confirm by opening `http://localhost:8000/api/v1/health` in your browser._
+_The backend server should now be running. You can confirm by opening `http://localhost:9000/api/v1/health` in your browser._
 
 ---
 
@@ -190,10 +190,10 @@ _The CLI output will display a Local URL (e.g., `http://localhost:5173`) and a N
 ### 2. Windows Firewall Blocking Network Traffic
 
 - **Symptom**: Your mobile phone cannot load the page, or the QR code URL times out.
-- **Remedy**: Windows Defender Firewall may block traffic on port `8000` or `5173`.
+- **Remedy**: Windows Defender Firewall may block traffic on port `9000` or `5173`.
   1. Open Windows Search and type **Windows Defender Firewall with Advanced Security**.
   2. Click **Inbound Rules** -> **New Rule**.
-  3. Choose **Port**, specify TCP ports `8000, 5173`, and select **Allow the connection**.
+  3. Choose **Port**, specify TCP ports `9000, 5173`, and select **Allow the connection**.
 
 ### 3. Loop Teardown Failures (`WinError 10038`)
 

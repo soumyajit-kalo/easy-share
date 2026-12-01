@@ -18,8 +18,8 @@ export default function JoinSession() {
     try {
       const backendHost =
         window.location.hostname === "localhost"
-          ? "localhost:8000"
-          : `${window.location.hostname}:8000`;
+          ? "localhost:9000"
+          : `${window.location.hostname}:9000`;
 
       // Verify room exists
       await axios.get(`http://${backendHost}/api/v1/rooms/${pin}`);

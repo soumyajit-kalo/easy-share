@@ -22,7 +22,7 @@ The diagram below shows how devices on the same local area network (LAN) interac
        |    +----------+-----------+                                 +----------+-----------+    |
        |               |           \                                            /               |
        |          HTTP |            \ WebSocket Events                         / WebSocket      |
-       |        Upload |             \ (Port 8000)                            /  (Port 8000)    |
+       |        Upload |             \ (Port 9000)                            /  (Port 9000)    |
        |       (Chunks)|              v                                      v                  |
        |               |       +-------------------------------------------------+              |
        |               |       |             FASTAPI ASGI SERVER                 |              |

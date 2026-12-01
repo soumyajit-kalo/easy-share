@@ -372,8 +372,8 @@ export default function RoomView() {
 
   const backendHost =
     window.location.hostname === "localhost"
-      ? "localhost:8000"
-      : `${window.location.hostname}:8000`;
+      ? "localhost:9000"
+      : `${window.location.hostname}:9000`;
 
   return (
     <div className="bg-white p-6 rounded-2xl shadow-md max-w-2xl w-full relative">
